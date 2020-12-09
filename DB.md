@@ -1,0 +1,1 @@
+[WebSite Table](https://github.com/web-slate/simple-google-search/wiki/Table:-WebSite)
