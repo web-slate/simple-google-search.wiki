@@ -25,7 +25,7 @@
 1. API: Search API Related Links
 1. API: Login API
 
-## Google Search - v0.3 Release
+## Google Search - v0.4 Release
 ### 20th Jan 21 - 2nd Feb
 1. FE: I'm Feeling Lucky Feature
 1. FE: Login Screen
