@@ -4,9 +4,9 @@ Follow the below steps to squash commits in a GitHub pull request:
 git fetch upstream
 git checkout <your-branch-name> 
 git rebase -i upstream/main
-<< 
+==
 - Choose squash for all of your commits, except the first one 
 - Edit the commit message to make sense, and describe all your changes >
->>``
+==
 git push origin <your-branch-name>  -f
 ```
