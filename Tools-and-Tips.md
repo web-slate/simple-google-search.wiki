@@ -1,3 +1,5 @@
+# Git: Squash commits
+
 Follow the below steps to squash commits in a GitHub pull request:
 
 ```sh
@@ -10,3 +12,4 @@ git rebase -i upstream/main
 ==
 git push origin <your-branch-name>  -f
 ```
+***
