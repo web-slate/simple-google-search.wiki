@@ -3,7 +3,7 @@
 Follow the below steps to squash commits in a GitHub pull request:
 
 ```sh
-git fetch upstream
+git fetch upstream main
 git checkout <your-branch-name> 
 git rebase -i upstream/main
 ==
