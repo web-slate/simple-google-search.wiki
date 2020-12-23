@@ -4,16 +4,20 @@
 [Not Yet Started] - 1. FE: Search Page and Result page  
 [Not Yet Started] - 1. API: Search API can have condition hard coded response at least for 2 keywords (facebook, youtube) 
 
-## Google Search - v0.1 Release - Sprint 100
+## Google Search - v0.1 Release - Sprint 100 (43 Points)
 ### 23rd Dec 20 - 5th Jan 21
-1. FE: Search Page and Result page
-1. FE: Create Angular Services - Sprint 101
-1. FE: Shared Components `client/src/shared` - Header, Body, Footer
-1. API: Search API can have condition hard coded response at least for 2 keywords (facebook, youtube)
-1. API: Search API get response from CouchBaseDB with seven keywords
+1. FE: (Rough) Search Page and Result page (3 Points)
+1. FE: Create Angular Services - Sprint 101 (2 Points)
+1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points)
+1. API: Search API can have condition hard coded response at least for 2 keywords [facebook, youtube] (13 Points)
+1. API: Add Couch Base Dependency for Sprint Boot - (5 Points)  
+1. API: Add DB Unit (CouchBase) Dependency for Sprint Boot - (5 Points)  
+1. API: Add Mockito (Model, Services) Dependency for Sprint Boot - (5 Points)  
+1. API: Add jacoco Coverage Dependency for Sprint Boot - (5 Points)  
 
 ## Google Search - v0.2 Release - Sprint 102
 ### 7th Jan - 19th Jan 21
+1. API: Search API get response from CouchBaseDB with seven keywords
 1. FE: Create Two Modules (SearchForm, Search Result)
 1. FE: Search Module - `client/src/modules` - SearchForm, SearchResult on top of GoogleSearchApp Module
 1. API: Search API Pagination
