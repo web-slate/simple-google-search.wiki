@@ -4,10 +4,10 @@
 [Not Yet Started] - 1. FE: Search Page and Result page  
 [Not Yet Started] - 1. API: Search API can have condition hard coded response at least for 2 keywords (facebook, youtube) 
 
-## Google Search - v0.1 Release - Sprint 100 (43 Points - FE: 10, API: 33)
+## Google Search - v0.1 Release - Sprint 100 (46 Points - FE: 13, API: 33)
 ### 23rd Dec 20 - 5th Jan 21
 1. FE: (Rough) Search Page and Result page (3 Points)
-1. FE: Create Angular Services and hard code data to result page - (2 Points)
+1. FE: Create Angular Services and hard code data to result page - (5 Points)
 1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points)
 1. API: Search API can have condition hard coded response at least for 2 keywords [facebook, youtube] (13 Points)
 1. API: Add Couch Base Dependency for Sprint Boot - (5 Points)  
