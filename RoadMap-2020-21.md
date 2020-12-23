@@ -1,8 +1,8 @@
 ## Google Search - Beta Release - Experimental Sprint
 ### 9th Dec 20 - 22nd Dec 20
-[Completed] - 1. FE: Simple Angular App and Spring Boot
-[Not Yet Started] - 1. FE: Search Page and Result page
-[Not Yet Started] - 1. API: Search API can have condition hard coded response at least for 2 keywords (facebook, youtube)
+[Completed] - 1. FE: Simple Angular App and Spring Boot  
+[Not Yet Started] - 1. FE: Search Page and Result page  
+[Not Yet Started] - 1. API: Search API can have condition hard coded response at least for 2 keywords (facebook, youtube) 
 
 ## Google Search - v0.1 Release - Sprint 100
 ### 23rd Dec 20 - 5th Jan 21
