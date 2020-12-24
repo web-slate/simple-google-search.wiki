@@ -6,6 +6,17 @@
 
 ## Google Search - v0.1 Release - Sprint 100 (46 Points - FE: 13, API: 33)
 ### 23rd Dec 20 - 5th Jan 21
+1. FE: (Hard Code HTML Content) - Create Home Router (Search Page) - `/` (5 Points) 
+1. FE: (Hard Code HTML Content) - Create Header Component -  (5 Points)
+1. FE: (Hard Code HTML Content) - Create Footer Component -  (5 Points)
+1. FE: (Hard Code HTML Content) - Create GoogleLogo Component -  (2 Points)
+1. FE: (TextBox Content) - Create AutoComplete Component - (5 Points)
+1. FE: (Hard Code HTML Content) - Create GoogleSearchButton Component - (5 Points)
+1. FE: (Hard Code HTML Content) - Create Search Router (Search Page) - `/search` - (2 Points)
+1. FE: (Hard Code HTML Content) - Create SearchForm Component 
+1. FE: (Hard Code HTML Content) - Create SearchResult Component
+1. FE: (Hard Code HTML Content) - Create SearchResultList Component
+1. FE: (Hard Code HTML Content) - Create SearchResultListItem Component
 1. FE: (Rough) Search Page and Result page (3 Points)
 1. FE: Create Angular Services and hard code data to result page - (5 Points)
 1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points)
