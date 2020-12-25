@@ -1,4 +1,4 @@
-## Google Search - Beta Release - Beta Sprint
+## Google Search - Testing Sprint
 ### 9th Dec 20 - 22nd Dec 20
 [Completed] - 1. FE: Simple Angular App and Spring Boot  
 [Not Yet Started] - 1. FE: Search Page and Result page  
