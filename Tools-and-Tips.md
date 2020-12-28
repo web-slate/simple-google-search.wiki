@@ -1,9 +1,17 @@
-# Git: Latest code
+# Git: Get Latest code
 
 ```sh
 git fetch upstream main
 git checkout <your-branch>
 git pull upstream main --rebase
+git push origin <your-branch> -f
+```
+
+# Git: Clean up
+
+```
+git branch -D main
+git checkout -b main upstream/main
 ```
 
 # Git: Squash commits
