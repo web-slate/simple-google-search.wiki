@@ -3,6 +3,7 @@
 Follow the below steps to squash commits in a GitHub pull request:
 
 ```sh
+git remote add upstream https://github.com/web-slate/simple-google-search.git
 git fetch upstream main
 git checkout <your-branch-name> 
 git rebase -i upstream/main
