@@ -1,3 +1,11 @@
+# Git: Latest code
+
+```sh
+git fetch upstream main
+git checkout <your-branch>
+git pull upstream main --rebase
+```
+
 # Git: Squash commits
 
 Follow the below steps to squash commits in a GitHub pull request:
