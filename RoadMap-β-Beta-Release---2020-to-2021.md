@@ -48,3 +48,10 @@
 1. FE: Login Screen
 1. FE: Guest Top Right Menu
 1. API: User Account Details API
+
+## Google Search - v0.5 Release - Sprint 105
+### 3rd Feb 21 - 16th Feb 21
+1. BE: Pagination of search result
+2. FE: Pagination of search result
+3. BE: No of result to be displayed on a page based on user preference
+4. FE: No of result to be displayed on a page based on user preference
