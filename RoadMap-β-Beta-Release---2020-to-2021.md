@@ -10,18 +10,18 @@
 [Completed] - 1. FE: (Hard Code HTML Content) - Create Header Component -  (5 Points)
 [Completed] - 1. FE: (Hard Code HTML Content) - Create Footer Component -  (5 Points)
 [Completed] - 1. FE: (Hard Code HTML Content) - Create GoogleLogo Component -  (2 Points)
-[Not yet started] - 1. FE: (TextBox Content) - Create AutoComplete Component - (5 Points)
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create GoogleSearchButton Component - (5 Points)
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create Search Router (Search Page) - `/search` - (2 Points)
+[Not yet started] - 1. FE: (TextBox Content) - Create AutoComplete Component - (5 Points) 
+[Not yet started] - 1. FE: (Hard Code HTML Content) - Create GoogleSearchButton Component - (5 Points) 
+[Not yet started] - 1. FE: (Hard Code HTML Content) - Create Search Router (Search Page) - `/search` - (2 Points) 
 [Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchForm Component 
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResult Component
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultList Component
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultListItem Component
-[Not yet started] - 1. FE: (Rough) Search Page and Result page (3 Points)
-[Not yet started] - 1. FE: Create Angular Services and hard code data to result page - (5 Points)
-[Not yet started] - 1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points)
-[Completed] - 1. API: Search API can have condition hard coded response at least for 2 keywords [facebook, youtube] (13 Points)
-[Completed] - 1. API: Add Couch Base Dependency for Sprint Boot - (5 Points)  
+[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResult Component 
+[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultList Component 
+[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultListItem Component 
+[Not yet started] - 1. FE: (Rough) Search Page and Result page (3 Points) 
+[Not yet started] - 1. FE: Create Angular Services and hard code data to result page - (5 Points) 
+[Not yet started] - 1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points) 
+[Completed] - 1. API: Search API can have condition hard coded response at least for 2 keywords [facebook, youtube] (13 Points) 
+[Completed] - 1. API: Add Couch Base Dependency for Sprint Boot - (5 Points). 
 [Completed] - 1. API: Add DB Unit (CouchBase) Dependency for Sprint Boot - (5 Points)  
 [Completed] - 1. API: Add Mockito (Model, Services) Dependency for Sprint Boot - (5 Points)  
 [Completed] - 1. API: Add jacoco Coverage Dependency for Sprint Boot - (5 Points)  
