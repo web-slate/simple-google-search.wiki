@@ -27,7 +27,7 @@
 [Completed] - 1. API: Add jacoco Coverage Dependency for Sprint Boot - (5 Points)  
 
 ## Google Search - v0.2 Release - Sprint 102
-### 7th Jan - 19th Jan 21
+### 6th Jan - 19th Jan 21
 [Not yet started] - 1. FE: (TextBox Content) - Create AutoComplete Component - (5 Points)  
 [Not yet started] - 1. FE: (Hard Code HTML Content) - Create GoogleSearchButton Component - (5 Points)  
 [Not yet started] - 1. FE: (Hard Code HTML Content) - Create Search Router (Search Page) - `/search` - (2 Points)  
