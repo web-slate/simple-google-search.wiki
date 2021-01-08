@@ -28,21 +28,59 @@
 
 ## Google Search - v0.2 Release - Sprint 102
 ### 6th Jan - 19th Jan 21
-[Not yet started] - 1. FE: (TextBox Content) - Create AutoComplete Component - (5 Points)  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create GoogleSearchButton Component - (5 Points)  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create Search Router (Search Page) - `/search` - (2 Points)  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchForm Component  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResult Component  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultList Component  
-[Not yet started] - 1. FE: (Hard Code HTML Content) - Create SearchResultListItem Component  
-[Not yet started] - 1. FE: (Rough) Search Page and Result page (3 Points)  
-[Not yet started] - 1. FE: Create Angular Services and hard code data to result page - (5 Points)  
-[Not yet started] - 1. FE: Shared Components `client/src/shared` - Header, Body, Footer (5 Points)  
-1. API: Search API get response from CouchBaseDB with seven keywords  
-1. FE: Create Two Modules (SearchForm, Search Result)  
-1. FE: Search Module - `client/src/modules` - SearchForm, SearchResult on top of GoogleSearchApp Module  
-1. API: Search API Pagination  
-1. API: Suggest API Services  
+### Home Page
+[Not yet started] - 1. FE: Create HomePage Component - (? Points)  
+[Not yet started] - 1. FE: Add New Home Router `/`  
+
+```
+create client/google-search-app/src/app/app-routing.module.ts
+const routes: Routes = [
+ // ...here
+];
+// Reference -  https://angular.io/tutorial/toh-pt5#routes
+```
+
+[Not yet started] - 1. FE: Create GoogleLogo Component - (? Points)  
+[Not yet started] - 1. FE: Create SimpleSearchInput Component - (? Points)  
+[Not yet started] - 1. FE: Create GoogleSearchButton Component - (? Points)  
+[Not yet started] - 1. FE: Call `<GoogleLogo><GoogleLogo/>` Component by Updating SearchForm Component  
+[Not yet started] - 1. FE: Call `<SimpleSearchInput><SimpleSearchInput/>` Component by Updating SearchForm Component  
+[Not yet started] - 1. FE: Call `<GoogleSearchButton><GoogleSearchButton/>` Component by Updating SearchForm Component  
+[Not yet started] - 1. FE: Call `<SearchForm><SearchForm/>` Component by Updating HomePage Component  
+
+### Search Page
+#### General
+[Not yet started] - 1. FE: Create SearchResultPage Component  
+[Not yet started] - 1. FE: Add New Search Router `/search`  
+
+```
+Update the array routes in client/google-search-app/src/app/app-routing.module.ts
+const routes: Routes = [];
+// Reference -  https://angular.io/tutorial/toh-pt5#routes
+```
+
+#### Search Page Header
+[Not yet started] - 1. FE: Call `<SearchForm><SearchForm/>` Component by Updating Header Component  
+[Not yet started] - 1. FE: Detect Router (which page) and pass @Input to `GoogleLogo size="sm"`, `SimpleSearchInput size="sm"`) in SearchForm Component  
+```
+Reference URL:  
+https://medium.com/@Carmichaelize/detecting-router-changes-with-angular-2-2f8c019788c3  
+https://tutorialedge.net/typescript/angular/angular-detecting-route-changes/  
+```
+[Not yet started] - 1. FE: Hide (detect router and add `@Input` canShow="false") `<GoogleSearchButton><GoogleSearchButton/>` Component by Updating SearchForm Component  
+
+#### Search Page Result Block
+[Not yet started] - 1. FE: Create Empty SearchResult Component  
+[Not yet started] - 1. FE: Create SearchResultListItem Component (with below example)  
+
+```
+<ul> <li> list ???
+Facebook - Log In or Sign Up (link the url)
+Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and videos, send messages and get updates.
+```
+
+[Not yet started] - 1. FE: Pass search result Array by calling `<SearchResultListItem></SearchResultListItem>` inside SearchResultList Component  
+[Not yet started] - 1. FE: Call `SearchResultList` inside SearchResult Component  
 
 ## Google Search - v0.3 Release - Sprint 103
 ### 20th Jan 21 - 2nd Feb
@@ -51,6 +89,9 @@
 1. API: FeelingLucky API
 1. API: Search API Related Links
 1. API: Login API
+1. API: Search API get response from CouchBaseDB with seven keywords  
+1. API: Search API Pagination  
+1. API: Suggest API Services  
 
 ## Google Search - v0.4 Release - Sprint 104
 ### 20th Jan 21 - 2nd Feb
